@@ -1,4 +1,4 @@
-Reference,Component,Specification,Quantity,Role in Circuit,
+Reference,Component,Specification,Quantity,Role in Circuit
 "Q1, Q2",BC547 NPN Transistor,TO-92 package (C-B-E pinout),2,Switching logic (series NAND pair)
 "SW1, SW2",Tactile Push Button,4-pin momentary SPST,2,Inputs A and B
 D1,LED,5mm (any standard color),1,Output indicator,"Long leg = Anode (+)"
