@@ -11,6 +11,10 @@ Two BC547 transistors connected in series pull the output node toward ground (`0
 - **Resistors used:** `1 kΩ` pull-up, `220 Ω` or `470 Ω` LED current-limiting resistor, `10 kΩ` base resistors
 - **Supply:** 5V–9V DC
 
+## Timelapse: 
+
+Go to https://lapse.hackclub.com/timelapse/AT30tKaQtRzg
+
 ## Truth Table & Build Test Log
 | Button A | Button B | Expected LED | First Test Result | Final Result |
 | :--- | :--- | :--- | :--- | :--- |
