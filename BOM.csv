@@ -5,6 +5,5 @@ D1,LED,5mm (any standard color),1,"Output indicator, Long leg = Anode (+)"
 R1,Resistor,1 kOhm (Brown-Black-Red),1,Pull-up resistor
 R2,Resistor,220 Ohm (Red-Red-Brown) or 470 Ohm (Yellow-Violet-Brown),1,LED current-limiting resistor
 "R3, R4",Resistor,10 kOhm (Brown-Black-Orange) or 1 kOhm,2,Base resistors for Q1 and Q2
-BB1,Solderless Breadboard,400 or 830 tie-points,1,Circuit prototyping platform
 PWR1,DC Power Supply,"5V to 9V DC (e.g., 9V battery + snap)",1,Power rails (+ and -)
-W1,Jumper Wires,Male-to-Male assortment,1,Interconnections
+W1,Jumper Wires,Male-to-Male assortment,9,Interconnections
