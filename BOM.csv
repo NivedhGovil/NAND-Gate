@@ -1,10 +1,10 @@
-Reference,Component,Specification,Quantity,Role in Circuit,Notes
-"Q1, Q2",BC547 NPN Transistor,TO-92 package (C-B-E pinout),2,Switching logic (series NAND pair),"Hold flat side facing you: Left=Collector, Middle=Base, Right=Emitter"
-"SW1, SW2",Tactile Push Button,4-pin momentary SPST,2,Inputs A and B,Wire diagonally across opposite pins
-D1,LED,5mm (any standard color),1,Output indicator,"Long leg = Anode (+), Short leg/flat edge = Cathode (-)"
-R1,Resistor,1 kOhm (Brown-Black-Red),1,Pull-up resistor,Connects from + rail to Output Node
-R2,Resistor,220 Ohm (Red-Red-Brown) or 470 Ohm (Yellow-Violet-Brown),1,LED current-limiting resistor,Connects from LED cathode (-) to - (Ground) rail
-"R3, R4",Resistor,10 kOhm (Brown-Black-Orange) or 1 kOhm,2,Base resistors for Q1 and Q2,Connects from push buttons to transistor Base pins
-BB1,Solderless Breadboard,400 or 830 tie-points,1,Circuit prototyping platform,
-PWR1,DC Power Supply,"5V to 9V DC (e.g., 9V battery + snap)",1,Power rails (+ and -),
-W1,Jumper Wires,Male-to-Male assortment,1,Interconnections,"As needed for rails, series link, and inputs"
+Reference,Component,Specification,Quantity,Role in Circuit,
+"Q1, Q2",BC547 NPN Transistor,TO-92 package (C-B-E pinout),2,Switching logic (series NAND pair)
+"SW1, SW2",Tactile Push Button,4-pin momentary SPST,2,Inputs A and B
+D1,LED,5mm (any standard color),1,Output indicator,"Long leg = Anode (+)
+R1,Resistor,1 kOhm (Brown-Black-Red),1,Pull-up resistor
+R2,Resistor,220 Ohm (Red-Red-Brown) or 470 Ohm (Yellow-Violet-Brown),1,LED current-limiting resistor
+"R3, R4",Resistor,10 kOhm (Brown-Black-Orange) or 1 kOhm,2
+BB1,Solderless Breadboard,400 or 830 tie-points,1,Circuit prototyping platform
+PWR1,DC Power Supply,"5V to 9V DC (e.g., 9V battery + snap)",1,Power rails (+ and -)
+W1,Jumper Wires,Male-to-Male assortment,1,Interconnections
