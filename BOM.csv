@@ -1,7 +1,7 @@
 Reference,Component,Specification,Quantity,Role in Circuit,
 "Q1, Q2",BC547 NPN Transistor,TO-92 package (C-B-E pinout),2,Switching logic (series NAND pair)
 "SW1, SW2",Tactile Push Button,4-pin momentary SPST,2,Inputs A and B
-D1,LED,5mm (any standard color),1,Output indicator,"Long leg = Anode (+)
+D1,LED,5mm (any standard color),1,Output indicator,"Long leg = Anode (+)"
 R1,Resistor,1 kOhm (Brown-Black-Red),1,Pull-up resistor
 R2,Resistor,220 Ohm (Red-Red-Brown) or 470 Ohm (Yellow-Violet-Brown),1,LED current-limiting resistor
 "R3, R4",Resistor,10 kOhm (Brown-Black-Orange) or 1 kOhm,2
