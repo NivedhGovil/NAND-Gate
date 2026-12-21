@@ -28,3 +28,9 @@ Go to https://lapse.hackclub.com/timelapse/AT30tKaQtRzg
 - **Root causes to check:** Transistor pinout, pushbutton orientation, wiring mistakes, wrong resistor values. 
 - **Fix:** Changing the direction of the pushbutton to fix the wiring issue. 
 
+---
+
+<img width="5888" height="2704" alt="NAND Gate - Breadboard View 1" src="https://github.com/user-attachments/assets/fd2891eb-a645-48a3-8496-a12067364967" />
+
+
+
