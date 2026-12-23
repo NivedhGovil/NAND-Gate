@@ -3,7 +3,7 @@
 A **NAND logic gate** built on a breadboard using two **BC547** NPN transistors, two tactile push buttons, and an LED. 
 
 ## Circuit Summary
-Two BC547 transistors connected in series pull the output node toward ground (`0`) **only** when both push buttons (`A` and `B`) are pressed at the same time. In all other states, the pull-up path keeps the LED **ON** (`1`).
+Two BC547 transistors connected in series pull the output node toward ground (`0`) only when both push buttons (`A` and `B`) are pressed at the same time. In all other states, the pull-up path keeps the LED ON (`1`).
 
 - **Transistors:** 2× BC547 
 - **Inputs:** 2× Push buttons
